@@ -6,7 +6,6 @@ title: Home
 My research lies at the interface of computational probability, statistics, and machine learning, encompassing both theoretical developments and applications. My work focuses on heavy-tailed and stable stochastic processes, non-Gaussian stable-driven stochastic models, Markov chains, non-classical limit theorems, statistical inference, and stable spatial modeling. I am also interested in generative learning and inverse problems for stable-driven stochastic dynamics, with an emphasis on developing probabilistic and statistical methods for learning complex stochastic systems.
 {: .statement}
 
-I am looking for motivated and talented students to join my research group. If you are interested, please feel free to contact me.
 {: .callout}
 
 ## Positions and responsibilities
