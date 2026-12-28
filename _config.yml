@@ -1,0 +1,67 @@
+# ---------------------------------------------------------------
+#  Site settings — edit this file to change your name, contact
+#  details, sidebar links and the navigation menu.
+# ---------------------------------------------------------------
+
+title: "Solym Manou-Abi"
+description: "Professor (Associate & HDR) of Mathematics and Data Science, University of Poitiers"
+url: "https://smanouab.github.io"
+baseurl: ""
+lang: en
+
+# Home-page sidebar
+author:
+  name: "Solym MANOU-ABI"
+  tagline: "Data Modeler"
+  position: "Professor (Associate & HDR) of Mathematics and Data Science at University of Poitiers"
+  affiliations:
+    - text: "School of Engineering ENSAR"
+      url: "https://ensar.univ-poitiers.fr/c/contacter-lensar/"
+    - text: "Laboratory of Mathematics and Applications, UMR CNRS 7348, Futuroscope campus"
+  emails:
+    - "solym.manou.abi@univ-poitiers.fr"
+    - "solym.manou.abi@math.univ-poitiers.fr"
+  # Optional portrait: upload a file with this exact name and it appears
+  # automatically at the top of the home-page sidebar.
+  photo: "/assets/images/photo.jpg"
+  links:
+    - label: "Academic Short CV"
+      url: "https://drive.google.com/file/d/1N9xEGfcDP4EGIHjGIW2TEuhOStpyIebH/view?usp=sharing"
+    - label: "Google Scholar"
+      url: "https://scholar.google.com/citations?user=1W1VfCgAAAAJ&hl=fr"
+    - label: "GitHub"
+      url: "https://github.com/smanouab"
+    - label: "ResearchGate"
+      url: "https://www.researchgate.net/profile/Solym-Manou-Abi?ev=hdr_xprf"
+    - label: "LinkedIn"
+      url: "http://www.linkedin.com/in/solym-manou-abi-phd-78201042"
+
+# Navigation menu (order = order on screen)
+nav:
+  - title: "Home"
+    url: "/"
+  - title: "Professional career"
+    url: "/career/"
+  - title: "Teaching"
+    url: "/teaching/"
+  - title: "Publications"
+    url: "/publications/"
+  - title: "Work in progress"
+    url: "/work-in-progress/"
+  - title: "Projects and students"
+    url: "/projects-students/"
+  - title: "Conference"
+    url: "/conferences/"
+  - title: "Miscellanea"
+    url: "/miscellanea/"
+  - title: "Data"
+    url: "/data/"
+
+footer: "Solym Manou-Abi · ©SMA"
+
+# Build settings (no need to change)
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md
