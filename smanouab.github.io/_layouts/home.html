@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<div class="home">
+
+  <aside class="card" aria-label="Profile">
+    {% if site.author.photo %}<img class="portrait" src="{{ site.author.photo | relative_url }}" alt="{{ site.author.name }}" onerror="this.remove()">{% endif %}
+    <h1 class="name">{{ site.author.name }}</h1>
+    {% if site.author.tagline %}<p class="tagline">{{ site.author.tagline }}</p>{% endif %}
+    <p class="position">{{ site.author.position | escape }}</p>
+    <ul class="affil">
+      {% for a in site.author.affiliations %}<li>{% if a.url %}<a href="{{ a.url }}">{{ a.text }}</a>{% else %}{{ a.text }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+    <ul class="mails">
+      {% for m in site.author.emails %}<li><a href="mailto:{{ m }}">{{ m }}</a></li>
+      {% endfor %}
+    </ul>
+    <ul class="links">
+      {% for l in site.author.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </aside>
+
+  <div class="prose home-main">
+    {{ content }}
+  </div>
+
+</div>
