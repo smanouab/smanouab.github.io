@@ -41,14 +41,14 @@ Non-chronological order.
 
 ## Submitted/Under review/Revision papers
 
-- Gilles Christ Dansou, Solym M. Manou-Abi and Yousri Slaoui (Preprint 2025). Nonparametric Recursive Estimation for the coefficients of Stable-Driven Stochastic Differential Equations. Under review/revision for SPA
+- Gilles Christ Dansou, Solym M. Manou-Abi and Yousri Slaoui (Preprint 2025). Nonparametric Recursive Estimation for the coefficients of Stable-Driven Stochastic Differential Equations. Under revision in SPA (Elsevier)
 - Essoham Ali, Adewale F. Lukman, Abdul-Nasah Soale and Solym M. Manou-Abi. (Preprint 2026) Shared–idiosyncratic frailty models for multivariate count data. Under revision in Statistical Papers (Springer)
 - Solym Manou-Abi, Thierry Kuate Mabap and Anoumou Attiogbe. (Preprint 2026). A Numerical and Statistical Framework for Parameter Estimation in an Age-Structured Population Dynamics Models. Under review in Mathematics and Computers in Simulation (Elsevier)
-- Solym M. Manou-Abi (Preprint 2026). Strong convergence rates of the Euler–Maruyama scheme for stable-driven SDEs with Hölder coefficients. Submitted/Under review
+- Solym M. Manou-Abi (Preprint 2026). Strong convergence rates of the Euler–Maruyama scheme for stable-driven SDEs with Hölder coefficients. Submitted
 - Solym M. Manou-Abi and Abdoul F. Ouedraogo (Preprint 2026). Stable approximation of sums of heavy-tailed martingale differences and Markov chains via Stein’s method. Submitted.
 - Solym M. Manou-Abi, Stefana Taberra Tsillefa and Angelo Rahenirina (Preprint 2025). Neural Networks for Stable-Driven Stochastic Differential Equations. Under review in Statistics and Computing (Springer).
 - Fridolin Melong and Solym M. Manou-Abi (Preprint 2025). Generalized *q*-Deformed Binomial and Trinomial Distributions of the First and Second Kinds: Normalization, Factorial Moments, and Parameter Estimation. Under review in Communications in Statistics - Simulation and Computation (Taylor & Francis).
-- Manou-Abi, S. M., Atchadé, M. N., Adechi, M.-J. S., & Depret, M.-H. (2026). A Flexible Threshold Spliced Model with Stable and Topp–Leone Exponential Components: Estimation and Applications. Under revision for Journal of Applied Statistics (Taylor & Francis).
+- Manou-Abi, S. M., Atchadé, M. N., Adechi, M.-J. S., & Depret, M.-H. (2026). A Flexible Threshold Spliced Model with Stable and Topp–Leone Exponential Components: Estimation and Applications. Under revision in Journal of Applied Statistics (Taylor & Francis).
 - Solym M. Manou-Abi, Lema Logamou Seknewna et al. (Preprint 2025). Data-Driven Spatio-Temporal Modeling of Mosquito Abundance in Mayotte Using Statistical and Machine Learning Approaches. (Interdisciplinary paper from a research contract. All code in Rstudio) Under review/revision.
 - Solym M. Manou-Abi et al. (Preprint 2025). A Data-Driven and Scalable Computational Framework for Spatio-Temporal Modeling of Fani Maoré Seismicity (Paper from a research contract. All code in Python) [👉 dashboard](https://seismic-dashboard-final.streamlit.app/) <https://github.com/smanouab/Fani-Maore-Dashboard>
 
